@@ -162,6 +162,15 @@ def lead_art(d, x, y, w, h):
                (x + w, y + h)], fill=ROCK)
     d.polygon([(x, y + h), (x + w * 0.3, y + h * 0.35),
                (x + w * 0.55, y + h)], fill=(96, 80, 60))
+    # snow caps so the peaks read as mountains, not pyramids
+    d.polygon([(x + w * 0.3, y + h * 0.35),
+               (x + w * 0.245, y + h * 0.47),
+               (x + w * 0.30, y + h * 0.43),
+               (x + w * 0.355, y + h * 0.47)], fill=(250, 250, 246))
+    d.polygon([(x + w * 0.75, y + h * 0.5),
+               (x + w * 0.705, y + h * 0.60),
+               (x + w * 0.75, y + h * 0.565),
+               (x + w * 0.795, y + h * 0.60)], fill=(250, 250, 246))
     d.rectangle([x, y + h - 34, x + w, y + h], fill=SAND)
     # headframe
     bx = x + w * 0.62
